@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8,<10
+playwright>=1.55,<2
+nbclient>=0.10,<1
+ipykernel>=6.30,<8

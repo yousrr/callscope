@@ -1,0 +1,9 @@
+[project]
+name = "callscope-local"
+version = "0.1.0"
+description = "Local call audio analysis and daily journal"
+requires-python = ">=3.11,<3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

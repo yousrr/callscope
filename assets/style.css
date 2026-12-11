@@ -1,0 +1,49 @@
+/* System fonts keep the interface usable without an internet connection. */
+:root { --ink:#182633; --teal:#176e62; --muted:#73818b; }
+.stApp { font-family:'Segoe UI',Arial,sans-serif; }
+.block-container { max-width:1450px; padding:2.5rem 3rem 4rem; }
+[data-testid="stSidebar"] { background:#122d31; border-right:0; }
+[data-testid="stSidebar"] * { color:#dce8e5; }
+[data-testid="stSidebar"] [data-baseweb="select"] * { color:#182633; }
+[data-testid="stSidebar"] input[role="combobox"] { color:#182633!important; }
+[data-testid="stSidebar"] [data-testid="stSelectbox"] svg { color:#176e62!important; }
+[data-testid="stSidebar"] [role="radiogroup"] { gap:10px; }
+[data-testid="stSidebar"] [role="radiogroup"] label { padding:10px 12px; border-radius:9px; }
+[data-testid="stSidebar"] [role="radiogroup"] label:hover { background:#244044; }
+[data-testid="stSidebar"] hr { border-color:#335054; }
+.brand { display:flex;gap:11px;align-items:center;margin:8px 0 5px; }
+.brand-icon { display:flex;align-items:center;gap:3px;background:#b8e5cd;border-radius:10px;padding:10px 9px;height:40px; }
+.brand-icon i { display:block;width:3px;background:#176e62;border-radius:3px; }
+.brand h2 { color:#fff!important;font-size:25px!important;font-weight:750;margin:0;padding:0;letter-spacing:-.6px; }
+.brand-sub { font-size:12px;color:#9dbbb7!important;line-height:1.6;margin:0 0 38px; }
+.eyebrow { font-size:11px;letter-spacing:1.8px;font-weight:700;color:#73818b;margin-bottom:12px; }
+.page-title { font-size:32px;font-weight:700;letter-spacing:-1px;line-height:1.22;margin:0 0 12px;color:#182633; }
+.page-subtitle { font-size:15px;line-height:1.7;color:#73818b;margin:0 0 30px;max-width:730px; }
+.hero { background:#e5eee8;border:1px solid #dbe6df;border-radius:18px;padding:34px 36px;margin-bottom:22px;position:relative;overflow:hidden; }
+.hero .page-title { font-size:38px;max-width:680px; }
+.hero .page-subtitle { margin-bottom:0;max-width:650px; }
+.hero-tag { display:inline-flex;align-items:center;gap:7px;font-size:10px;font-weight:700;letter-spacing:1px;color:#397264;background:#f6faf6;border:1px solid #cfdfd4;border-radius:20px;padding:6px 11px;margin-bottom:20px; }
+.card { background:white;border:1px solid #e2e7e9;border-radius:13px;padding:22px;min-height:108px;margin:2px 0 20px; }
+.card-label { font-size:12px;color:#73818b;margin-bottom:9px; }
+.card-value { font-size:29px;letter-spacing:-.9px;font-weight:700;line-height:1.25;color:#182633; }
+.card-sub { font-size:11px;color:#73818b;margin-top:7px; }
+.section-title { font-size:17px;font-weight:650;letter-spacing:-.3px;color:#182633;margin:12px 0 17px; }
+.step { background:#fff;border:1px solid #e2e7e9;padding:22px;border-radius:12px;min-height:145px; }
+.step h4 { font-size:15px;color:#176e62;margin:0 0 12px; }
+.step p { font-size:13px;line-height:1.7;color:#73818b;margin:0; }
+.empty { border:1px dashed #cad8d2;border-radius:14px;background:#fafcfb;padding:38px;text-align:center;margin:10px 0 28px; }
+.empty h3 { font-size:20px;margin:0 0 10px; }.empty p { font-size:14px;color:#73818b;margin:0; }
+.call-title { font-weight:650;color:#182633;font-size:15px;overflow-wrap:anywhere; }
+.call-meta { font-size:12px;color:#73818b;line-height:1.8; }
+.badge { display:inline-block;font-size:10px;font-weight:600;color:#176e62;background:#e7f3ed;padding:4px 9px;border-radius:20px; }
+.footnote { color:#73818b;font-size:11px;line-height:1.7;margin-top:28px; }
+.transcript-row { border-bottom:1px solid #e9edef;padding:10px 0 15px; }
+.transcript-row p { font-size:15px;line-height:1.75;white-space:pre-wrap;margin:8px 0 0;overflow-wrap:anywhere; }
+.transcript-time { color:#8a969d;font-size:11px;font-variant-numeric:tabular-nums; }
+[data-testid="stMetric"] { background:white;border:1px solid #e2e7e9;border-radius:12px;padding:16px; }
+.stButton>button,.stDownloadButton>button { border-radius:8px;min-height:40px;font-weight:600; }
+[data-testid="stVerticalBlockBorderWrapper"]>div { border-radius:12px; }
+[data-testid="stTabs"] button p { font-size:14px; }
+header[data-testid="stHeader"] { background:transparent; }
+#MainMenu,footer { visibility:hidden; }
+@media(max-width:800px) { .block-container {padding:2rem 1rem;} .hero {padding:24px;} .hero .page-title {font-size:28px;} .page-title {font-size:27px;} .card {padding:15px;} }

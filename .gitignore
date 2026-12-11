@@ -1,0 +1,10 @@
+.env
+.venv/
+.cache/
+models/
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+test-results/
+learning/.ipynb_checkpoints/
